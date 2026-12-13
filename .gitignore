@@ -1,0 +1,7 @@
+.vercel
+.env*
+vercel-login.log
+vercel-login.err
+task_plan.md
+findings.md
+progress.md

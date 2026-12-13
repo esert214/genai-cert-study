@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="資策會生成式 AI 能力認證（III）備考學習站：零基礎暖身、重點教材、名詞典、題庫、全真模擬考、錯題本與 21 天新手／14 天衝刺計畫。" />
+<title>生成式 AI 能力認證 · 備考學習站</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f6ef7'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EAI%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">AI</div>
+      <div class="brand-text">
+        <strong>GenAI 認證</strong>
+        <span>資策會 · 備考學習站</span>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav">
+      <a href="#/" data-route="dashboard"><span class="ico">▦</span>儀表板</a>
+      <a href="#/map" data-route="map"><span class="ico">◎</span>學習地圖</a>
+      <a href="#/learn" data-route="learn"><span class="ico">▤</span>重點教材</a>
+      <a href="#/glossary" data-route="glossary"><span class="ico">◈</span>名詞典</a>
+      <a href="#/quiz" data-route="quiz"><span class="ico">✎</span>章節練習</a>
+      <a href="#/exam" data-route="exam"><span class="ico">⏱</span>全真模擬考</a>
+      <a href="#/review" data-route="review"><span class="ico">⟲</span>錯題本</a>
+      <a href="#/plan" data-route="plan"><span class="ico">▣</span>讀書計畫</a>
+      <a href="#/resources" data-route="resources"><span class="ico">☰</span>考試資源</a>
+    </nav>
+
+    <div class="side-foot">
+      <div class="mini-countdown" id="miniCountdown">
+        <span class="mini-label">距離考試</span>
+        <strong>—</strong>
+      </div>
+      <div class="side-actions">
+        <button class="ghost-btn" type="button" data-action="toggle-theme" title="切換深色模式">◐ 主題</button>
+        <button class="ghost-btn" type="button" data-action="export-data" title="匯出進度備份">⇩ 備份</button>
+      </div>
+      <p class="side-note">非官方備考資源 · 內容依官方考綱整理</p>
+    </div>
+  </aside>
+
+  <div class="backdrop" id="backdrop" data-action="close-menu"></div>
+
+  <div class="main-wrap">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-action="toggle-menu" aria-label="開啟選單">☰</button>
+      <div class="topbar-title" id="topbarTitle">儀表板</div>
+      <div class="topbar-right">
+        <span class="pill pill-soft" id="topbarExam">—</span>
+        <button class="icon-btn" type="button" data-action="toggle-theme" aria-label="切換主題">◐</button>
+      </div>
+    </header>
+
+    <main id="view" class="view" tabindex="-1"></main>
+
+    <footer class="site-foot">
+      <span>資策會「生成式 AI 能力認證」備考學習站</span>
+      <span class="dot">·</span>
+      <span>80 題 / 90 分鐘 / 70 分及格</span>
+      <span class="dot">·</span>
+      <span>資料僅供學習參考，請以官方簡章為準</span>
+    </footer>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/curriculum.js"></script>
+<script src="data/plain.js"></script>
+<script src="data/questions1.js"></script>
+<script src="data/questions2.js"></script>
+<script src="data/glossary.js"></script>
+<script src="data/plan.js"></script>
+<script src="data/resources.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/views.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
