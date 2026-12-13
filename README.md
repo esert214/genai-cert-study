@@ -3,6 +3,8 @@
 給資策會（III）**生成式 AI 能力認證**考生用的學習網站，特別為「完全沒學過 AI」的人設計：先白話懂，再記考試名詞。內容依官方四大評鑑主題整理：生成式 AI 基礎知識、能力強化、應用技能、倫理法律。
 
 > **線上版：<https://genai-cert-study.vercel.app>**（手機、電腦都能開，直接分享給朋友）
+> **GitHub 備份：<https://github.com/esert214/genai-cert-study>**
+> 網站「考試資源」頁附 QR Code，可下載列印給朋友掃描。
 
 > 考試：80 題單選 / 90 分鐘 / 滿分 100 / **70 分及格** / 答錯不倒扣
 > 報名費 NT$1,300，證書效期 2 年。資訊請以[官方頁面](https://www.iiiedu.org.tw/certifications/exam/6)為準。
